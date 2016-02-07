@@ -15,7 +15,7 @@
 
 ## Размещение скомпилированного файла проекта на сервере и его запуск.
 (Как минимум работает для .war приложения)
-После того, как maven приложение скомпилировано, в папке проекта **target** появляется файл проекта: .war, .jar или .ear.
+После того, как maven приложение скомпилировано, в папке **SearchPortal-BuildProject/target** появляется основной файл проекта SearchPortal-BuildProject-1.0-SNAPSHOT.ear.
 * Копируем этот файл в папку сервера + server\default\deploy. Например `D:\UNC\jboss-6.1.0.Final\server\default\deploy`.
 * Запускаем приложение(предыдущий пункт)
-* проверяем в браузере. Например `http://localhost:8080/SearchPortal-Web`
+* проверяем в браузере`http://localhost:8080/SearchPortal-Web`
