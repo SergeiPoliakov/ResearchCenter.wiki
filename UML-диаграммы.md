@@ -1,3 +1,3 @@
 ## Диаграмма объектов таблицы:
 
-![](https://drive.google.com/open?id=0B3AR31zCLN3oYmxZVUtSRGc2Rlk)
+![](https://pp.vk.me/c630026/v630026399/1587f/dOkZSk1oX18.jpg)
